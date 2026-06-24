@@ -1,0 +1,11 @@
+```text
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# data/crop_data.csv
